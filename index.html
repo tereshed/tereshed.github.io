@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LiveStyleVideo — Not Like the Movies Studio</title>
+  <style>
+    :root { --bg: #0f1218; --card: #171b24; --border: #262c3a; --fg: #ece8de; --muted: #9aa3b2; --accent: #e55b3c; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.6; }
+    main { max-width: 760px; margin: 0 auto; padding: 56px 24px; }
+    .tag { display: inline-block; padding: 4px 10px; border-radius: 999px; background: rgba(229,91,60,.15); color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+    h1 { font-size: 36px; line-height: 1.15; margin: 14px 0 12px; }
+    p { color: var(--muted); font-size: 16px; }
+    .grid { display: grid; gap: 14px; margin: 28px 0; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+    .card h2 { font-size: 17px; margin: 0 0 6px; }
+    .card a { color: var(--fg); text-decoration: none; font-weight: 600; }
+    .card a:hover { color: var(--accent); }
+    .card span { display: block; font-size: 13px; color: var(--muted); margin-top: 4px; }
+    footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); display: flex; gap: 20px; font-size: 14px; }
+    footer a { color: var(--muted); }
+    footer a:hover { color: var(--fg); }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="tag">YouTube Publishing Studio</span>
+    <h1>LiveStyleVideo</h1>
+    <p>
+      Internal creator publishing and A/B thumbnail management studio behind the
+      <strong>Not Like the Movies</strong> documentary channels, exploring everyday life across different countries and decades.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h2><a href="https://www.youtube.com/channel/UCovbQNolRpjGSp8gwByDu8Q" target="_blank" rel="noopener">Not Like the Movies</a></h2>
+        <span>English Channel</span>
+      </div>
+      <div class="card">
+        <h2><a href="https://www.youtube.com/channel/UClVUS7_w1DLkOTtmS35QSgA" target="_blank" rel="noopener">Не как в кино</a></h2>
+        <span>Russian Channel</span>
+      </div>
+      <div class="card">
+        <h2><a href="https://www.youtube.com/channel/UC3az1td1pLZxUhld6bbaF2g" target="_blank" rel="noopener">No Como en el Cine</a></h2>
+        <span>Spanish Channel (LatAm)</span>
+      </div>
+    </div>
+
+    <p>
+      LiveStyleVideo is operated exclusively by the channel owner to schedule uploads, manage series playlists, and rotate thumbnail experiments across owned channels using YouTube Data API v3.
+    </p>
+
+    <footer>
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="/terms.html">Terms of Service</a>
+    </footer>
+  </main>
+</body>
+</html>
